@@ -53,9 +53,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
 <!--默认使用极速内核：针对国内浏览器产商-->
 <meta name="renderer" content="webkit">
-<title>简洁的目录浏览程序 Files Gallery 去弹窗方法&nbsp;|&nbsp;老林笔记</title>
+<title>使用宝塔 Docker Compose 安装 Moments&nbsp;|&nbsp;老林笔记</title>
 <meta name="keywords" content="" />
-<meta name="description" content="一款非常不错的图片管理php源码，单文件index.php，未授权每次打开会弹出窗口。" />
+<meta name="description" content="极简朋友圈 Moments 介绍：1、支持设置标签2、支持上传图片，可以上传到服务器，也可以在后台开启上传到 S33、支持生成缩略图，但是目前只支持直接上传到服务器时生成缩略图，将在后续版本中支持上传到 S3 时生成缩略图4、支持 Markdown 语法，但是目前只适配了常用的几个标签，将在后续版本中支持更多的标签5、支持点赞6、支持评论，可以在后台打开或关闭评论功能7、支持回到顶部按钮，PC 端和手机端都有8、多用户模式,后台可以自由开启是否运行注册多用户9、支持在Linux/MacOS/Windows平台双击本地启动.10、标签的定义,以#号开头,空格/空行结尾的中间的部分会被认为是标签.11、完善了tag标签的选择,在memo发言的输入框里点击右键可以选择标签来插入.12、默认用户名密码admin/a123456,登陆后后台可以修改." />
 <link href="/assets/qblog/style.css" rel="stylesheet" type="text/css" />
 <link href="/assets/js/highlightjs/dark.css" rel="stylesheet" type="text/css" />
 <script type="text/javascript" language="javascript" src="/assets/js/jquery.min.js"></script>
@@ -600,22 +600,140 @@ document.body.addEventListener('input', POWERMODE);
     <div id="main1">         
 <div id="article">
 <div  id="printview">
-<h1>简洁的目录浏览程序 Files Gallery 去弹窗方法</h1><div class="text">
-<center><a href="https://www.files.gallery/" target="_blank">官方网址</a> | <a href="https://cdn.jsdelivr.net/npm/files.photo.gallery/index.php" target="_blank" style="">下载网址</a> | <a href="https://demo.files.gallery/" target="_blank">演示网址</a></center><p>
+<h1>使用宝塔 Docker Compose 安装 Moments</h1><div class="text">
+<center><a href="https://github.com/kingwrcy/moments" target="_blank">极简朋友圈</a> | <a href="https://discussion.mblog.club/" target="_blank" style="">极简论坛</a> | <a href="https://m.mblog.club/" target="_blank">演示网址</a> | <a href="https://markdown.com.cn/" target="_blank">Markdown 教程</a><br>
+另一个多用户版： <a href="https://github.com/RandallAnjie/moments" target="_blank" style="">极简朋友圈</a> | <a href="https://moments.randallanjie.com/" target="_blank" style="">演示网址</a> | <a href="https://randallanjie.notion.site/2218a0eb29f4482e92a159b3c4a3147e?v=34be316502e14e96a40b1085d4593078&pvs=4" target="_blank">开发进度</a></center>
 
-一款非常不错的图片管理php源码，单文件index.php，未授权每次打开会弹出授权窗口。</p><p><font color="#ff0000">搜索&nbsp;</font><span style="font-size: 0.8em; white-space: pre-wrap;"><b style=""><font color="#008080">var CodeMirror = {}; </font></b></span><font color="#ff0000">，</font>复制下方代码<font color="#000000">将其</font><b style=""><font color="#ff0000">替换</font></b><font color="#000000">掉即可，这段代码作用：</font></p><p><font color="#000000">1、</font>解决不能使用中文文件名或中文目录；</p><p>2、去掉弹窗。</p><pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;" title="双击复制代码"><code class="javascript hljs" codemark="1">localStorage.setItem(<span class="hljs-string">'files:qrx'</span>, <span class="hljs-string">'&lt;?php echo base64_encode($_SERVER['</span>SERVER_NAME<span class="hljs-string">']); ?&gt;'</span>);<span class="hljs-comment">//加入这一行解决不能使用中文文件名或中文目录</span>
-<span class="hljs-keyword">var</span> CodeMirror = {};
-!<span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params"></span>)</span>{<span class="hljs-keyword">const</span> t=<span class="hljs-built_in">window</span>.XMLHttpRequest;<span class="hljs-built_in">window</span>.XMLHttpRequest=<span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params"></span>)</span>{<span class="hljs-keyword">const</span> e=<span class="hljs-keyword">new</span> t;<span class="hljs-keyword">return</span> e.open=<span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params">n,o,s,p,l</span>)</span>{<span class="hljs-string">"GET"</span>===n&amp;&amp;o.startsWith(<span class="hljs-string">"&lt;?php echo config::$version ?&gt;files.photo.gallery@"</span>)&amp;&amp;o.endsWith(<span class="hljs-string">"/lang/zh.json"</span>)&amp;&amp;(<span class="hljs-built_in">arguments</span>[<span class="hljs-number">1</span>]=<span class="hljs-built_in">arguments</span>[<span class="hljs-number">1</span>].replace(<span class="hljs-regexp">/@[0-9\.]+\/lang/</span>,<span class="hljs-string">"@latest/lang"</span>)),<span class="hljs-string">"POST"</span>===n&amp;&amp;o.includes(<span class="hljs-string">"auth.photo.gallery"</span>)&amp;&amp;(e.send=<span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params">e</span>)</span>{t.prototype.send.apply(<span class="hljs-keyword">this</span>,[<span class="hljs-string">"app=2&amp;host=demo.files.gallery"</span>])}),t.prototype.open.apply(<span class="hljs-keyword">this</span>,<span class="hljs-built_in">arguments</span>)},e}}();<span class="hljs-comment">//加入这一行去掉弹窗</span><br></code></pre><p>&nbsp;<strike>下面代码已经失效。</strike></p><pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="javascript hljs" codemark="1">&lt;script&gt;
-  <span class="hljs-comment">// 将当前页面的主机名(hostname)转换为Base64编码字符串</span>
-  <span class="hljs-keyword">const</span> encodedHostname = btoa(location.hostname);
-  
-  <span class="hljs-comment">// 在浏览器的 localStorage 中设置一个名为 "files:ned" 的项目</span>
-  <span class="hljs-comment">// 其值为上面得到的 Base64 编码后的主机名</span>
-  localStorage.setItem(<span class="hljs-string">"files:ned"</span>, encodedHostname);
-<span class="xml"><span class="hljs-tag">&lt;/<span class="hljs-title">script</span>&gt;</span></span></code></pre>
+<strong>极简朋友圈 Moments 介绍：</strong><br>
+<p>1、支持设置标签</p>
+<p>2、支持上传图片，可以上传到服务器，也可以在后台开启上传到 S3</p>
+<p>3、支持生成缩略图，但是目前只支持直接上传到服务器时生成缩略图，将在后续版本中支持上传到 S3 时生成缩略图</p>
+<p>4、支持 Markdown 语法，但是目前只适配了常用的几个标签，将在后续版本中支持更多的标签</p>
+<p>5、支持点赞</p>
+<p>6、支持评论，可以在后台打开或关闭评论功能</p>
+<p>7、支持回到顶部按钮，PC 端和手机端都有</p>
+<p>8、多用户模式,后台可以自由开启是否运行注册多用户</p>
+<p>9、支持在Linux/MacOS/Windows平台双击本地启动.</p>
+<p>10、标签的定义,以#号开头,空格/空行结尾的中间的部分会被认为是标签.</p>
+<p>11、完善了tag标签的选择,在memo发言的输入框里点击右键可以选择标签来插入.</p>
+<p>12、默认用户名密码<font size="3" color="#ff3300"><strong>admin/a123456</strong></font>,登陆后后台可以修改.</p>
 
-<a href="/assets/file/2024/12/2024122001.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/12/2024122001.webp"></a></div>
-<p class="time clb">信息科技 2024-12-20 02:07:24 通过 网页 <i class="iconfont icon-view"></i> 浏览(2754) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<strong>简易安装说明：</strong><br>
+1、安装<a href="https://www.bt.cn/new/download.html" target="_blank">宝塔</a>，正式版9.3.0 通用安装脚本
+
+<pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="bash hljs" codemark="1"><span class="hljs-keyword">if</span> [ <span class="hljs-operator">-f</span> /usr/bin/curl ];<span class="hljs-keyword">then</span> curl <span class="hljs-operator">-s</span>SO https://download.bt.cn/install/install_panel.sh;<span class="hljs-keyword">else</span> wget -O install_panel.sh https://download.bt.cn/install/install_panel.sh;<span class="hljs-keyword">fi</span>;bash install_panel.sh ed8484bec</code></pre>
+
+2、运行docker-compose命令<br>
+<p>[1] 利用 FlashFXP 软件进入服务器，在服务器根目录下建立 moments 目录，将 docker-compose.yml 上传到这里。</p>
+<b>docker-compose.yml 内容：</b>
+
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;"><code class="bash hljs" codemark="1">services:
+  moments:
+    image: kingwrcy/moments:latest
+    container_name: moments
+    restart: always
+    environment:
+      PORT: <span class="hljs-number">3000</span>
+      JWT_KEY: <span class="hljs-string">"<span class="hljs-variable">$JWT_KEY</span>"</span>
+	  ENABLE_SWAGGER: <span class="hljs-literal">true</span>
+    ports:
+      - <span class="hljs-number">3000</span>:<span class="hljs-number">3000</span>
+    volumes:
+      - /www/wwwroot/moments:/app/data
+      - /etc/localtime:/etc/localtime:ro
+      - /etc/timezone:/etc/timezone:ro</code></pre>
+      
+$JWT_KEY 在线生成<br>
+打开 <a href="https://tool.lu/uuid" target="_blank">https://tool.lu/uuid</a> 生成不带 - 的 UUID 作为 JWT_KEY。<br><br>
+
+ENABLE_SWAGGER，是否启用swagger文档，默认false,开启填true,启用之后访问路径/swagger/index.html即可<br>
+
+可以通过请求api获取数据并展示到前端，服务端的ip+端口+/swagger/index.html，默认的服务端（Windows）端口是37892，完整的地址如下: http://localhost:37892/swagger/index.html<br><br>
+
+<center><a href="/assets/file/2024/12/2024122201.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/12/2024122201.webp"></a></center>
+
+<p>[2] 利用SSH工具远程进入服务器，进入到moments目录下，一定要进入到该目录下，命令是cd /XX你的Docker映射目录/moments/，进入目录后，我们来启动docker-compose，直接输入命令 <font size="3" color="#ff6600"><strong>docker-compose up</strong></font> 即可</p>
+
+<center><a href="/assets/file/2024/12/2024122002.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/12/2024122002.webp"></a></center>
+
+<p>[3] 命令输入后开始跑代码，最后提示“ All migrations have been successfully applied.”后该Docker项目即安装完成。用你<b>服务器IP+3000端口即可访问</b>。</p>
+
+<p>[4]<strong>反向代理（用域名直接访问）</strong></p>
+
+<center><a href="/assets/file/2024/12/2024122003.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/12/2024122003.webp"></a><br>
+
+<a href="/assets/file/2024/12/2024122004.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/12/2024122004.webp"></a></center>
+
+<strong>篇外：</strong><br>
+1、查看系统里存在哪些docker<br>
+docker ps<br><br>
+
+2、找到 NAMES，用下面命令进入docker<br>
+docker exec -it linji /bin/sh<br><br>
+
+3、查看日志，环境变量配置LOG_LEVEL=debug<br>
+[root@VM-8-2-centos ~]# docker restart moments<br>
+moments<br>
+[root@VM-8-2-centos ~]# docker logs moments<br>
+
+<strong>使用经验：</strong><br>
+
+1、在主页定位到你想要删除的帖子，点击这个帖子中你的头像（是头像不是昵称），进入到了单条帖子展示页面。页面右上角有三个点，点一下，下方会弹出<b>置顶、编辑、删除三个选项</b><br>
+
+2、#号开头的,空格/空行结尾的会被认为是标签.<br>
+
+3、在自定义CSS中加入<br>
+
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;"><code class="css hljs" codemark="1">// [1]. 如何去除底部 <span class="hljs-tag">github</span> <span class="hljs-tag">star</span>?
+<span class="hljs-class">.footer</span> <span class="hljs-tag">a</span><span class="hljs-attr_selector">[rel='noopener noreferrer']</span><span class="hljs-rules">{<span class="hljs-rule"><span class="hljs-attribute">display</span>:<span class="hljs-value">none</span></span>;}</span>
+
+// [2]. 即可完成代码高亮的强制换行
+<span class="hljs-tag">pre</span> <span class="hljs-tag">code</span> <span class="hljs-rules">{ 
+  <span class="hljs-rule"><span class="hljs-attribute">word-break</span>:<span class="hljs-value">break-all</span></span>; 
+}</span>
+
+// [3]. 修改上传图片之间的缝隙间距
+<span class="hljs-rule"><span class="hljs-attribute">div</span>:<span class="hljs-value"><span class="hljs-function">has</span>(&gt; .full-cover-image-mult) {
+  gap: <span class="hljs-number">0.05rem</span> <span class="hljs-important">!important</span></span></span>; 
+}
+
+<span class="hljs-tag">div</span><span class="hljs-class">.grid</span><span class="hljs-class">.gap-2</span><span class="hljs-pseudo">:has(</span>&gt; <span class="hljs-tag">div</span><span class="hljs-class">.relative</span>) <span class="hljs-rules">{
+  <span class="hljs-rule"><span class="hljs-attribute">gap</span>:<span class="hljs-value"> <span class="hljs-number">0.05rem</span> <span class="hljs-important">!important</span></span></span>; 
+}</span>
+
+// [4]. 如何更改全站字体
+*<span class="hljs-rules">{<span class="hljs-rule"><span class="hljs-attribute">font-family</span>:<span class="hljs-value"> <span class="hljs-string">"LXGW WenKai Screen"</span>, sans-serif <span class="hljs-important">!important</span></span></span>;}</span></code></pre>
+
+4.如何加入访问量统计?<br>
+
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;"><code class="javascript hljs" codemark="1"><span class="hljs-built_in">document</span>.addEventListener(<span class="hljs-string">"DOMContentLoaded"</span>, () =&gt; {
+  setTimeout(() =&gt; {
+    <span class="hljs-built_in">document</span>
+      .querySelector(<span class="hljs-string">".footer"</span>)
+      .insertAdjacentHTML(
+        <span class="hljs-string">"afterend"</span>,
+        <span class="hljs-string">`&lt;div class='flex text-sm justify-center'&gt;&lt;div id="busuanzi_container_site_pv"&gt;本站总访问量&lt;span id="busuanzi_value_site_pv"&gt;&lt;/span&gt;次&lt;/div&gt;&lt;/div&gt;`</span>
+      );
+    <span class="hljs-keyword">var</span> script = <span class="hljs-built_in">document</span>.createElement(<span class="hljs-string">"script"</span>);
+    script.src = <span class="hljs-string">"//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"</span>;
+    script.async = <span class="hljs-literal">true</span>;
+    <span class="hljs-built_in">document</span>.head.appendChild(script);
+  }, <span class="hljs-number">500</span>);
+});</code></pre>
+
+5.重置密码<br>
+目前没有别的办法重置密码,只有修改数据库.见编辑SQLITE数据库.<br>
+
+或者任何能正常打开SQLITE数据库的工具都行,数据库见前面的环境变量部分.<br>
+
+打开<a href="https://bcrypt-generator.com/" target="_blank">bcrypt-generator</a>或者其他类似的bcrypt在线加密的网站,加密你的密码.<br>
+
+复制加密后的密码,编辑数据库,更新User表pwd字段,更新完后记得关掉5555端口的映射,执行npx prisma studio命令停止5555端口.<br>
+
+<strong>在宝塔里升级 Moments</strong><br>
+
+<center><a href="/assets/file/2024/12/2024122005.webp" data-fancybox="gallery" data-caption="" style=""><img src="/assets/file/2024/12/2024122005.webp"></a></center></div>
+<p class="time clb">信息科技 2024-12-20 03:43:15 通过 网页 <i class="iconfont icon-view"></i> 浏览(3413) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
@@ -625,13 +743,13 @@ document.body.addEventListener('input', POWERMODE);
 <p style="color: #999;"><i class="fa fa-angle-left em12" style="color: #d0d0d0;"></i>
 <i class="fa fa-angle-left em12 mr6" style="margin-right: 6px;color: #d0d0d0;"></i>
 上一篇</p>
-<a class="pre" href="/b8/999.html"><div style="height: 3.2em;overflow: hidden;">上一篇文章</div></a></div>
+<a class="pre" href="/b7/999.html"><div style="height: 3.2em;overflow: hidden;">简洁的目录浏览程序 Files Gallery 去弹窗方法</div></a></div>
 
 <div id="predown">
 <p style="color: #999;">下一篇
 <i class="fa fa-angle-right em12 ml6" style="margin-left: 6px;color: #d0d0d0;"></i>
 <i class="fa fa-angle-right em12" style="color: #d0d0d0;"></i></p>
-<a class="next" href="/b7/1001.html"><div style="height: 3.2em;overflow: hidden;">使用宝塔 Docker Compose 安装 Moments</div></a></div>
+<a class="next" href="/b7/1001.html"><div style="height: 3.2em;overflow: hidden;">Moments 开源朋友圈在Windows上的使用</div></a></div>
 </div>
 <!-- 上一篇 下一篇 结束-->
    <div id="comments">

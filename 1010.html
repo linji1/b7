@@ -53,9 +53,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
 <!--默认使用极速内核：针对国内浏览器产商-->
 <meta name="renderer" content="webkit">
-<title>10个Excel函数&nbsp;|&nbsp;老林笔记</title>
+<title>LOOKUP函数依据区间对照表进行数据查询！&nbsp;|&nbsp;老林笔记</title>
 <meta name="keywords" content="" />
-<meta name="description" content="Excel专门做过统计，有10个Excel函数经常被大家使用到，且使用的频率非常高，而且这10个Excel函数要是学会了，效率至少提高1倍，玩转最近本的Excel还是没问题的，这10个函数包含了：sum函数、if函数、lookup函数、vlookup函数、match函数、choose函数、date函数、days函数、find函数、index函数。" />
+<meta name="description" content="如何根据分数区间等级对照表，查找对应具体分数所处于的等级情况。如下图所示：D1:F7单元格区域是学生的成绩表，A1:B5单元格区域是学生成绩的区间等级对照表，A列已经按照升序进行了排序。0~60分对应不及格，60~80分对应及格，80~95分对应中等，95分以上对应优等。我们想要在F列根据E列的学生考试具体的成绩查询出对应的等级。" />
 <link href="/assets/qblog/style.css" rel="stylesheet" type="text/css" />
 <link href="/assets/js/highlightjs/dark.css" rel="stylesheet" type="text/css" />
 <script type="text/javascript" language="javascript" src="/assets/js/jquery.min.js"></script>
@@ -600,159 +600,53 @@ document.body.addEventListener('input', POWERMODE);
     <div id="main1">         
 <div id="article">
 <div  id="printview">
-<h1>10个Excel函数</h1><div class="text">
-Excel专门做过统计，有10个Excel函数经常被大家使用到，且使用的频率非常高，而且这10个Excel函数要是学会了，效率至少提高1倍，玩转最近本的Excel还是没问题的，这10个函数包含了：sum函数、if函数、lookup函数、vlookup函数、match函数、choose函数、date函数、days函数、find函数、index函数。<br>
+<h1>LOOKUP函数依据区间对照表进行数据查询！</h1><div class="text">
+如何根据分数区间等级对照表，查找对应具体分数所处于的等级情况。<br>
 
-<strong>1、SUM 函数</strong><br>
+如下图所示：<br>
 
-此函数用于对单元格中的值求和。<br>
+D1:F7单元格区域是学生的成绩表，A1:B5单元格区域是学生成绩的区间等级对照表，A列已经按照升序进行了排序。0~60分对应不及格，60~80分对应及格，80~95分对应中等，95分以上对应优等。我们想要在F列根据E列的学生考试具体的成绩查询出对应的等级。
 
-<strong>公式：</strong><br>
+<center><a href="/assets/file/2024/12/2024122901.png" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122901.png" style="max-width: 100%;"></a></center>
 
-=SUM(A2:A10)<br>
+解题思路<br>
 
-=SUM(A2:A10, C2:C10) <br>
+我们可以在F2单元格输入函数公式：<br>
 
-<center><a href="/assets/file/2024/12/2024122801.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122801.webp" style="max-width: 100%;"></a></center>
+<strong>=LOOKUP(E2,A$2:A$5,B$2:B$5)</strong><br>
 
-<strong>IF 函数</strong><br>
+回车结束公式后下拉填充至F7单元格。<br>
 
-此函数用于在条件为真时返回一个值，条件为假时返回另一个值。下面是 IF 函数的用法视频。<br>
+LOOKUP函数在A$2:A$5单元格区域中查找考试成绩，并返回A$2:A$5单元格区域中小于或等于考试成绩的最大值对应的B$2:B$5单元格区域中的等级。<br>
 
-<strong>公式：</strong><br>
+<center><a href="/assets/file/2024/12/2024122902.gif" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122902.gif" style="max-width: 100%;"></a></center>
 
-=IF(C2=”Yes”,1,2)<br>
+使用以上公式：<br>
 
+<strong>=LOOKUP(E2,A$2:A$5,B$2:B$5)</strong><br>
 
-<center><a href="/assets/file/2024/12/2024122802.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122802.webp" style="max-width: 100%;"></a></center>
+它的优点在于仅需要引用单元格区域，而不用指定返回的查询区域的列号。如果我们更加的简练一些，将A1:B5单元格区域成绩等级对照表也省略去掉，也就是不使用成绩对照表的话，可以直接在D2单元格输入以下函数：<br>
 
-<strong>LOOKUP 函数</strong><br>
+=LOOKUP(E2,{0;60;80;95},{"不及格";"及格";"中等";"优等"})<br>
 
-需要查询一行或一列并查找另一行或列中的相同位置的值时，请使用此函数。<br>
+LOOKUP函数的第二参数使用的是升序排列的常量数组{0;60;80;95}；<br>
 
-<strong>公式：</strong><br>
+在LOOKUP函数的第二参数中查询小于或者等于E2单元格考试成绩的最大值的位置，并返回对应的第三参数常量数组{"不及格";"及格";"中等";"优等"}中对应位置的值，这种方法可以取代IF函数完成多个区间的判断查询。<br>
 
-=LOOKUP(4.19, A2:A6, B2:B6)<br>
+<center><a href="/assets/file/2024/12/2024122903.png" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122903.png" style="max-width: 100%;"></a></center>
 
+我们也可以将如下公式：<br>
 
-<center><a href="/assets/file/2024/12/2024122803.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122803.webp" style="max-width: 100%;"></a></center>
+<strong>=LOOKUP(E2,A$2:A$5,B$2:B$5)</strong><br>
 
-<strong>VLOOKUP 函数</strong><br>
+简单的修改为：<br>
 
-如果需要按行查找表或区域中的内容，请使用此函数。例如，按员工号查找某位员工的姓氏，或通过查找员工的姓氏查找该员工的电话号码（就像使用电话簿）。请观看这个 VLOOKUP 用法视频。<br>
+<strong>=LOOKUP(E2,A$2:B$5)</strong><br>
 
-<strong>公式：</strong><br>
+依然可以完成同样的查询结果。<br>
 
-=VLOOKUP(A18,A10:C15,3,0)<br>
-
-
-<center><a href="/assets/file/2024/12/2024122804.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122804.webp" style="max-width: 100%;"></a></center>
-
-<strong>MATCH 函数</strong><br>
-
-使用此函数搜索单元格区域中的项，然后返回该项在该区域中的相对位置。例如，如果区域 A1:A3 包含值 5、7 和 38，则公式 =MATCH (7,A1:A3,0) 返回数字 2，因为 7 是该区域中的第二个项目。<br>
-
-<strong>公式：</strong><br>
-
-=MATCH(25,A1:A3,0)<br>
-
-
-<center><a href="/assets/file/2024/12/2024122805.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122805.webp" style="max-width: 100%;"></a></center>
-
-<strong>CHOOSE 函数</strong><br>
-
-此函数用于根据索引号从最多 254 个数值中选择一个。例如，如果 value1 到 value7 表示一周的 7 天，那么将 1 到 7 之间的数字用作 index_num 时，CHOOSE 将返回其中的某一天。<br>
-
-<strong>公式：</strong><br>
-
-=CHOOSE(2,A1:A10,B1:B10,C1:C10)<br>
-
-
-<center><a href="/assets/file/2024/12/2024122806.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122806.webp" style="max-width: 100%;"></a></center>
-
-<strong>DATE 函数</strong><br>
-
-此函数用于返回代表特定日期的连续序列号。此函数在公式，而非单元格引用提供年、月和日的情况中非常有用。例如，可能有一个工作表所包含的日期使用了 Excel 无法识别的格式（如 YYYYMMDD）。<br>
-
-<strong>公式：</strong><br>
-
-=DATE(A10,B10,C10)<br>
-
-
-<center><a href="/assets/file/2024/12/2024122807.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122807.webp" style="max-width: 100%;"></a></center>
-
-<strong>DATEDIF 函数</strong><br>
-
-用于计算两个日期之间的天数、月数或年数。<br>
-
-<strong>公式：</strong><br>
-
-=DATEDIF(A23,TODAY(),"y")<br>
-
-
-<center><a href="/assets/file/2024/12/2024122808.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122808.webp" style="max-width: 100%;"></a></center>
-
-<strong>DAYS 函数</strong><br>
-
-此函数用于返回两个日期之间的天数。<br>
-
-<strong>公式：</strong><br>
-
-=DAYS("2023-03-01", "2023-02-01")<br>
-
-=DAYS(A2,A3)<br>
-
-<strong>语法：</strong><br>
-
-DAYS(end_date, start_date)<br>
-
-DAYS 函数语法具有以下参数。<br>
-
-End_date，必需。Start_date 和 End_date 是用于计算期间天数的起止日期。<br>
-
-Start_date，必需。Start_date 和 End_date 是用于计算期间天数的起止日期。<br>
-
-<strong>注意: </strong><br>
-
-Excel 可将日期存储为序列号，以便可以在计算中使用它们。默认情况下，1900 年 1 月 1 日的序列号是 1，而 2008 年 1 月 1 日的序列号是39448，这是因为它距 1900 年 1 月 1 日有 39447 天。<br>
-
-<strong>FIND、FINDB 函数</strong><br>
-
-函数 FIND 和 FINDB 用于在第二个文本串中定位第一个文本串。这两个函数返回第一个文本串的起始位置的值，该值从第二个文本串的第一个字符算起。<br>
-
-<strong>公式：</strong><br>
-
-=FIND("M",A2,3)<br>
-
-=FINDB("M",A2,3)<br>
-
-<strong>语法：</strong><br>
-
-FIND(find_text, within_text, [start_num])FINDB(find_text, within_text, [start_num])<br>
-
-FIND 和 FINDB 函数语法具有下列参数：<br>
-
-find_text，必需。要查找的文本。<br>
-
-within_text，必需。包含要查找文本的文本。<br>
-
-start_num，可选。指定开始进行查找的字符。<br>
-
-within_text 中的首字符是编号为 1 的字符。<br>
-
-如果省略 start_num，则假定其值为 1。<br>
-
-<strong>INDEX 函数</strong><br>
-
-此函数用于返回表格或区域中的值或值的引用。<br>
-
-<strong>公式：</strong><br>
-
-=INDEX(A2:B3,2,2)<br>
-
-
-<center><a href="/assets/file/2024/12/2024122809.webp" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122809.webp" style="max-width: 100%;"></a></center></div>
-<p class="time clb">信息科技 2024-12-28 19:07:05 通过 网页 <i class="iconfont icon-view"></i> 浏览(3051) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<center><a href="/assets/file/2024/12/2024122904.gif" data-fancybox="gallery"><img src="/assets/file/2024/12/2024122904.gif" style="max-width: 100%;"></a></center></div>
+<p class="time clb">信息科技 2024-12-29 19:05:11 通过 网页 <i class="iconfont icon-view"></i> 浏览(3045) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
@@ -762,13 +656,13 @@ within_text 中的首字符是编号为 1 的字符。<br>
 <p style="color: #999;"><i class="fa fa-angle-left em12" style="color: #d0d0d0;"></i>
 <i class="fa fa-angle-left em12 mr6" style="margin-right: 6px;color: #d0d0d0;"></i>
 上一篇</p>
-<a class="pre" href="/b8/1009.html"><div style="height: 3.2em;overflow: hidden;">上一篇文章</div></a></div>
+<a class="pre" href="/b7/1009.html"><div style="height: 3.2em;overflow: hidden;">10个Excel函数</div></a></div>
 
 <div id="predown">
 <p style="color: #999;">下一篇
 <i class="fa fa-angle-right em12 ml6" style="margin-left: 6px;color: #d0d0d0;"></i>
 <i class="fa fa-angle-right em12" style="color: #d0d0d0;"></i></p>
-<a class="next" href="/b7/1011.html"><div style="height: 3.2em;overflow: hidden;">LOOKUP函数依据区间对照表进行数据查询！</div></a></div>
+<a class="next" href="/b8/1011.html"><div style="height: 3.2em;overflow: hidden;">下一篇文章</div></a></div>
 </div>
 <!-- 上一篇 下一篇 结束-->
    <div id="comments">

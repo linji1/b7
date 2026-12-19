@@ -53,9 +53,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
 <!--默认使用极速内核：针对国内浏览器产商-->
 <meta name="renderer" content="webkit">
-<title>✅202501030-填写公共安全视频图像信息系统备案平台&nbsp;|&nbsp;老林笔记</title>
+<title>Windows10/11开机自启热点保持开启状态&nbsp;|&nbsp;老林笔记</title>
 <meta name="keywords" content="" />
-<meta name="description" content="【通知】各中学、中心小学、市直校（园）：以下是还没有完成视频监控备案的学校名单，请登录“公共安全视频图像信息系统备案平台”（http://psvs.mps.gov.cn），进行注册、填写相关信息，具体操作请参考以下文件中的《公共视频系统备案填报指南》。备案过程中遇到的技术问题，请劲直与雷州市公安局（余警官0759-8499002）反馈。市一小、七小、八小及各镇中心小学负责通知辖区面上小学或幼儿园备案。请各学校务必明天前完成。【雷州市教育局政安股 2025.6.30】【通知】各校：请各校于6月24日前完成视频监控备案，没有完成被省通报的将约谈主要负责人。具体请看操作步骤。" />
+<meta name="description" content="" />
 <link href="/assets/qblog/style.css" rel="stylesheet" type="text/css" />
 <link href="/assets/js/highlightjs/dark.css" rel="stylesheet" type="text/css" />
 <script type="text/javascript" language="javascript" src="/assets/js/jquery.min.js"></script>
@@ -600,16 +600,50 @@ document.body.addEventListener('input', POWERMODE);
     <div id="main1">         
 <div id="article">
 <div  id="printview">
-<h1>✅202501030-填写公共安全视频图像信息系统备案平台</h1><div class="text">
-<p style="text-align: center;"><a href="https://psvs.mps.gov.cn/" target="_blank" style=""><font size="4">公共安全视频图像信息系统备案平台</font></a></p>
+<h1>Windows10/11开机自启热点保持开启状态</h1><div class="text">
+<a href="/assets/file/2025/06/2025070201.webp" data-fancybox="gallery" style=""><img src="/assets/file/2025/06/2025070201.webp" class="zhiche" data-extentions-extra-ocr-id="33b4b2acbdb2523dbdf742ce6d6e175a"></a>
+<br>
 
-<p>【通知】各中学、中心小学、市直校（园）：以下是还没有完成视频监控备案的学校名单，请登录“公共安全视频图像信息系统备案平台”（<a href="http://psvs.mps.gov.cn" target="_blank" style="">http://psvs.mps.gov.cn</a>），进行注册、填写相关信息，具体操作请参考以下文件中的《公共视频系统备案填报指南》。备案过程中遇到的技术问题，请劲直与雷州市公安局（余警官0759-8499002）反馈。市一小、七小、八小及各镇中心小学负责通知辖区面上小学或幼儿园备案。请各学校务必明天前完成。【雷州市教育局政安股&nbsp;2025.6.30】</p>
+<b>开机自启( shell:startup )</b>
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;" title="双击复制代码"><code class="bash hljs" codemark="1">%appdata%\Microsoft\Windows\Start Menu\Programs\Startup</code></pre>
 
-<p>【通知】各校：请各校于6月24日前完成视频监控备案，没有完成被省通报的将约谈主要负责人。具体请看操作步骤。</p>
+脚本（wifi.bat）
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;" title="双击复制代码"><code class="bash hljs" codemark="1">powershell -executionpolicy remotesigned -file <span class="hljs-string">"%appdata%\Microsoft\Windows\Start Menu\Programs\wifi.ps1"</span></code></pre>
 
-<a href="/assets/file/2025/06/2025062504.webp" data-fancybox="gallery" style=""><img src="/assets/file/2025/06/2025062504.webp" class="zhiche" style="width: 100%;height: auto;" loading="lazy" data-extentions-extra-ocr-id="4bf795665a070d0e3249c5ad540eebc1"></a>
-<a href="/assets/file/2025/06/公共安全视频图像信息系统备案平台.webp" data-fancybox="gallery" style=""><img src="/assets/file/2025/06/公共安全视频图像信息系统备案平台.webp" class="zhiche" style="width: 100%;height: auto;" loading="lazy" data-extentions-extra-ocr-id="185d3e312450287b4c0d4ac4503af1fc"></a></div>
-<p class="time clb">信息科技 2025-06-19 17:40:44 通过 手机 <i class="iconfont icon-view"></i> 浏览(2950) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<b>关联程序</b>
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;" title="双击复制代码"><code class="bash hljs" codemark="1">%appdata%\Microsoft\Windows\Start Menu\Programs</code></pre>
+
+脚本（wifi.ps1）
+<pre style="max-width: 100%; overflow-x: auto; text-wrap-mode: wrap; overflow-wrap: break-word; line-height: 1.8em;" title="双击复制代码"><code class="bash hljs" codemark="1">Add-Type -AssemblyName System.Runtime.WindowsRuntime
+<span class="hljs-variable">$asTaskGeneric</span> = ([System.WindowsRuntimeSystemExtensions].GetMethods() | ? { <span class="hljs-variable">$_</span>.Name <span class="hljs-operator">-eq</span> <span class="hljs-string">'AsTask'</span> -and <span class="hljs-variable">$_</span>.GetParameters().Count <span class="hljs-operator">-eq</span> <span class="hljs-number">1</span> -and <span class="hljs-variable">$_</span>.GetParameters()[<span class="hljs-number">0</span>].ParameterType.Name <span class="hljs-operator">-eq</span> <span class="hljs-string">'IAsyncOperation`1'</span> })[<span class="hljs-number">0</span>]
+Function A<span class="hljs-built_in">wait</span>(<span class="hljs-variable">$WinRtTask</span>, <span class="hljs-variable">$ResultType</span>) {
+<span class="hljs-variable">$asTask</span> = <span class="hljs-variable">$asTaskGeneric</span>.MakeGenericMethod(<span class="hljs-variable">$ResultType</span>)
+<span class="hljs-variable">$netTask</span> = <span class="hljs-variable">$asTask</span>.Invoke(<span class="hljs-variable">$null</span>, @(<span class="hljs-variable">$WinRtTask</span>))
+<span class="hljs-variable">$netTask</span>.Wait(-<span class="hljs-number">1</span>) | Out-Null
+<span class="hljs-variable">$netTask</span>.Result
+}
+Function A<span class="hljs-built_in">wait</span>Action(<span class="hljs-variable">$WinRtAction</span>) {
+<span class="hljs-variable">$asTask</span> = ([System.WindowsRuntimeSystemExtensions].GetMethods() | ? { <span class="hljs-variable">$_</span>.Name <span class="hljs-operator">-eq</span> <span class="hljs-string">'AsTask'</span> -and <span class="hljs-variable">$_</span>.GetParameters().Count <span class="hljs-operator">-eq</span> <span class="hljs-number">1</span> -and !<span class="hljs-variable">$_</span>.IsGenericMethod })[<span class="hljs-number">0</span>]
+<span class="hljs-variable">$netTask</span> = <span class="hljs-variable">$asTask</span>.Invoke(<span class="hljs-variable">$null</span>, @(<span class="hljs-variable">$WinRtAction</span>))
+<span class="hljs-variable">$netTask</span>.Wait(-<span class="hljs-number">1</span>) | Out-Null
+}
+<span class="hljs-variable">$connectionProfile</span> = [Windows.Networking.Connectivity.NetworkInformation,Windows.Networking.Connectivity,ContentType=WindowsRuntime]::GetInternetConnectionProfile()
+<span class="hljs-variable">$tetheringManager</span> = [Windows.Networking.NetworkOperators.NetworkOperatorTetheringManager,Windows.Networking.NetworkOperators,ContentType=WindowsRuntime]::CreateFromConnectionProfile(<span class="hljs-variable">$connectionProfile</span>)
+<span class="hljs-keyword">if</span> (<span class="hljs-variable">$tetheringManager</span>.TetheringOperationalState <span class="hljs-operator">-eq</span> <span class="hljs-number">1</span>)
+{
+<span class="hljs-string">"Hotspot is already On!"</span>
+}
+<span class="hljs-keyword">else</span>{
+<span class="hljs-string">"Hotspot is off! Turning it on"</span>
+A<span class="hljs-built_in">wait</span> (<span class="hljs-variable">$tetheringManager</span>.StartTetheringAsync()) ([Windows.Networking.NetworkOperators.NetworkOperatorTetheringOperationResult])
+}</code></pre>
+
+<div style="clear: both; border-left: 0pt solid rgb(214, 192, 148); width: 100%;"><div style="background-color: rgb(230, 238, 247); border-bottom: 1px dashed rgb(64, 138, 183) ! important; color: rgb(63, 103, 165); font-weight: bold; padding: 5px;" title=""><i class="fas fa-download"></i> 下载文件 </div><div style="border-color: -moz-use-text-color rgb(230, 238, 247) rgb(230, 238, 247); border-style: none solid solid; border-width: 0pt 1px 1px; color: #E6EEF7; padding: 10px;" title="">
+
+<a href="/assets/file/2025/06/Programs.zip" target="_blank" style="">Windows10/11开机自启热点保持开启状态相关代码</a>
+
+</div></div></div>
+<p class="time clb">信息科技 2025-07-02 11:43:47 通过 网页 <i class="iconfont icon-view"></i> 浏览(2308) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
@@ -619,13 +653,13 @@ document.body.addEventListener('input', POWERMODE);
 <p style="color: #999;"><i class="fa fa-angle-left em12" style="color: #d0d0d0;"></i>
 <i class="fa fa-angle-left em12 mr6" style="margin-right: 6px;color: #d0d0d0;"></i>
 上一篇</p>
-<a class="pre" href="/b6/1130.html"><div style="height: 3.2em;overflow: hidden;">✅202501029-准备预防接种检查需要资料</div></a></div>
+<a class="pre" href="/b6/1132.html"><div style="height: 3.2em;overflow: hidden;">上一篇文章</div></a></div>
 
 <div id="predown">
 <p style="color: #999;">下一篇
 <i class="fa fa-angle-right em12 ml6" style="margin-left: 6px;color: #d0d0d0;"></i>
 <i class="fa fa-angle-right em12" style="color: #d0d0d0;"></i></p>
-<a class="next" href="/b6/1132.html"><div style="height: 3.2em;overflow: hidden;">下一篇文章</div></a></div>
+<a class="next" href="/b4/1134.html"><div style="height: 3.2em;overflow: hidden;">2025-2026学年校历</div></a></div>
 </div>
 <!-- 上一篇 下一篇 结束-->
    <div id="comments">
@@ -640,7 +674,7 @@ document.body.addEventListener('input', POWERMODE);
 <div class="s_e"><input name="pmail" tabindex="2" placeholder="邮箱(选填)" id="pmail" type="email" class="input_narrow" value="" maxlength="30" /></div>
 <div class="s_e"><input name="purl" tabindex="3" placeholder="网址(选填)" id="purl" type="url" class="input_narrow" value="" maxlength="50" /><input type="hidden" id="tid" name="tid" value="7"></div>
 </div>
-	 	 <div class="s_e"><button type="button" onClick="addpl('1131','0')" id="add" class="btn"> 提 交 </button> <button type="button" onClick="history.back();" id="bck" class="btn"> 返 回 </button><span id="errmsg"></span></div>
+	 	 <div class="s_e"><button type="button" onClick="addpl('1133','0')" id="add" class="btn"> 提 交 </button> <button type="button" onClick="history.back();" id="bck" class="btn"> 返 回 </button><span id="errmsg"></span></div>
      </form></div>	
         </div>	
     </div>
