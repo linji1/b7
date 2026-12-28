@@ -53,7 +53,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
 <!--默认使用极速内核：针对国内浏览器产商-->
 <meta name="renderer" content="webkit">
-<title>php把时间计算成几分钟前，几小时前，几天前的函数&nbsp;|&nbsp;老林笔记</title>
+<title>php把时间计算成几分钟前，几小时前，几天前的函数 | 老林笔记</title>
 <meta name="keywords" content="" />
 <meta name="description" content="&lt;?php//计算时间，规则如下，如果一小时内，显示分钟，如果大于1小时小于1天显示小时，如果大于天且小于3天，显示天数，否则显示日期时间function time_aaa($s){     $m=0;$hr=0;$d=0;$td=now;     if($s&gt;59) {         $m = (int)($s/60);         $s = $s-($m*60); // sec left over         $td = $m 秒钟前;     } " />
 <link href="/assets/qblog/style.css" rel="stylesheet" type="text/css" />
@@ -640,7 +640,7 @@ document.body.addEventListener('input', POWERMODE);
 <span class="hljs-keyword">echo</span> <span class="hljs-variable">$td</span>; <span class="hljs-comment">// 输出</span>
  
 <span class="hljs-preprocessor">?&gt;</span></code></pre></div>
-<p class="time clb">信息科技 2011-11-01 20:09:24 通过 网页 <i class="iconfont icon-view"></i> 浏览(5210) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<p class="time clb">信息科技 2011-11-01 20:09:24 通过 网页 <i class="iconfont icon-view"></i> 浏览(5215) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
 	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
@@ -949,7 +949,7 @@ translate.selectLanguageTag.refreshRender();
 //translate.language.setDefaultTo('english'); //先设置默认翻译为的什么语言
 //translate.selectionTranslate.start(); //开启鼠标划词翻译能力
 translate.listener.start();	//开启html页面变化的监控，对变化部分会进行自动翻译。注意，这里变化区域，是指使用 translate.setDocuments(...) 设置的区域。如果未设置，那么为监控整个网页的变化
-//translate.service.use('client.edge');//由微软直接提供翻译支持，不在依赖翻译服务器
+translate.service.use('client.edge');//由微软直接提供翻译支持，不在依赖翻译服务器
 translate.execute(); //执行翻译初始化操作，显示出select语言选择
 </script>
 <!-- 为代码块加上双击复制功能 -->
