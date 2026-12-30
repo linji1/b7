@@ -358,7 +358,26 @@ document.body.addEventListener('input', POWERMODE);
 </div>
 <div id="wrap">   <div id="content">
     <div id="main">
-	<div class="class"><i class="fa fa-folder-open"></i><span style="padding-left: 10px;">信息科技</span><span style="padding-left: 10px;">共 109 篇</span></div>	    	 
+	<div class="class"><i class="fa fa-folder-open"></i><span style="padding-left: 10px;">信息科技</span><span style="padding-left: 10px;">共 110 篇</span></div>	    	 
+      <div id="log-629" class="post_list">
+	  <a href="/b7/629.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">让php强制使用https协议（http自动跳转到https）</h2></a>      <div class="excerpt">
+	  	  <div class="textPost" data-url="/b7/629.html">其实很简单，在你的程序引用的全局脚本加上
+<br>
+<pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="php hljs" codemark="1"><span class="hljs-keyword">if</span>(<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">"SERVER_PORT"</span>] !== <span class="hljs-string">'443'</span>) {
+  header(<span class="hljs-string">'location:https://'</span>.<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">'SERVER_NAME'</span>].<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">'REQUEST_URI'</span>]);
+  <span class="hljs-keyword">exit</span>;
+}</code></pre>
+应该是通用的<br>
+如果你没有引用的全局脚本，建议你写一个（更方便你的开发），本人建议有能力的用上框架，是不错的<br>
+有的人会问我怎么不使用$_SERVER["HTTPS"]变量，因为这个是局限性的，fastcgi等是无用的（例如nginx），而$_SERVER["SERVER_PORT"]是一定存在的，无论是apache还是nginx等等都可以使用</p></div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2020-12-22 通过网页 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4947) <a href="/b7/629.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
       <div id="log-627" class="post_list">
 	  <a href="/b7/627.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">PHP数据类型转换(字符转数字,数字转字符)</h2></a>      <div class="excerpt">
 	  	  <div class="textPost" data-url="/b7/627.html"><p>原文链接：<a href="http://blog.sina.com.cn/s/blog_7dc1ff4d0101deb7.html" style="">http://blog.sina.com.cn/s/blog_7dc1ff4d0101deb7.html</a></p><p>PHP的数据类型转换属于强制转换，允许转换的PHP数据类型有：</p><pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="javascript hljs" codemark="1">（int）、（integer）：转换成整形
@@ -371,7 +390,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2020-12-20 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5067) <a href="/b7/627.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5076) <a href="/b7/627.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -394,7 +413,7 @@ for /f %%i in ('findstr /i . List.txt 2^>nul') do dism /online /norestart /add-p
 	  <div class="meta">
 	  <p class="time">2020-10-22 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(12417) <a href="/b7/626.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(12433) <a href="/b7/626.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -421,7 +440,7 @@ setTimeout(function(){document.getElementById("这里放id").style.display = "no
 	  <div class="meta">
 	  <p class="time">2020-10-20 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5922) <a href="/b7/625.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5933) <a href="/b7/625.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -445,7 +464,7 @@ setTimeout(function(){document.getElementById("这里放id").style.display = "no
 	  <div class="meta">
 	  <p class="time">2020-09-19 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4789) <a href="/b7/618.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4798) <a href="/b7/618.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -466,7 +485,7 @@ cho 执行完成</code></pre></div>
 	  <div class="meta">
 	  <p class="time">2020-09-17 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(6816) <a href="/b7/617.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(6823) <a href="/b7/617.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -477,7 +496,7 @@ cho 执行完成</code></pre></div>
 	  <div class="meta">
 	  <p class="time">2020-05-16 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5967) <a href="/b7/596.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5975) <a href="/b7/596.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -489,7 +508,7 @@ cho 执行完成</code></pre></div>
 	  <div class="meta">
 	  <p class="time">2020-05-16 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5541) <a href="/b7/595.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5549) <a href="/b7/595.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -514,7 +533,7 @@ sum就是将各个值相加。形如：1+1+0+1+0+1+1+0+1+1</div>
 	  <div class="meta">
 	  <p class="time">2020-04-12 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5306) <a href="/b7/583.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5312) <a href="/b7/583.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -525,30 +544,11 @@ sum就是将各个值相加。形如：1+1+0+1+0+1+1+0+1+1</div>
 	  <div class="meta">
 	  <p class="time">2020-04-11 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(6086) <a href="/b7/582.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-581" class="post_list">
-	  <a href="/b7/581.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">jQuery实现table列的隐藏和展示</h2></a>      <div class="excerpt">
-	  	  <div class="textPost" data-url="/b7/581.html"><pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="html hljs xml" codemark="1"><span class="hljs-tag"><<span class="hljs-title">html</span>></span>
-<span class="hljs-tag"><<span class="hljs-title">body</span>></span>    
-<span class="hljs-tag"><<span class="hljs-title">script</span> <span class="hljs-attribute">language</span>=<span class="hljs-value">"javascript"</span> <span class="hljs-attribute">src</span>=<span class="hljs-value">"./jquery.min.js"</span>></span><span class="undefined"></span><span class="hljs-tag"></<span class="hljs-title">script</span>></span>    
-<span class="hljs-tag"><<span class="hljs-title">script</span> <span class="hljs-attribute">type</span>=<span class="hljs-value">"text/javascript"</span>></span><span class="javascript">   
-$(<span class="hljs-built_in">document</span>).ready(<span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params"></span>)</span>{   
-           $(<span class="hljs-string">"td:eq(2)"</span>,$(<span class="hljs-string">"tr"</span>)).hide();   
-           $(<span class="hljs-string">"td:eq(3)"</span>,$(<span class="hljs-string">"tr"</span>)).hide();   
-           $(<span class="hljs-string">"td:eq(4)"</span>,$(<span class="hljs-string">"tr"</span>)).hide();   
-           $(<span class="hljs-string">"#button1"</span>).click(<span class="hljs-function"><span class="hljs-keyword">function</span>(<span class="hljs-params"></span>)</span>{</span></code></pre></div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2020-04-11 通过网页 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4865) <a href="/b7/581.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(6093) <a href="/b7/582.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	<div class="pagination">
-		<span class="info"> 共计：109 条记录 每页:10条</span><a href='list-7-1.html'>首页</a><a href='list-7-5.html'>&lt;</a><a href='list-7-4.html'>4</a><a href='list-7-5.html'>5</a><span class="current">6</span><a href='list-7-7.html'>7</a><a href='list-7-8.html'>8</a><a href='list-7-7.html'>&gt;</a><a href='list-7-11.html'>尾页</a>	</div>
+		<span class="info"> 共计：110 条记录 每页:10条</span><a href='list-7-1.html'>首页</a><a href='list-7-5.html'>&lt;</a><a href='list-7-4.html'>4</a><a href='list-7-5.html'>5</a><span class="current">6</span><a href='list-7-7.html'>7</a><a href='list-7-8.html'>8</a><a href='list-7-7.html'>&gt;</a><a href='list-7-11.html'>尾页</a>	</div>
     </div> 
 	<div id="sidebar"> 
      <div class="sidebar">

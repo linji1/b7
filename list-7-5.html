@@ -358,7 +358,31 @@ document.body.addEventListener('input', POWERMODE);
 </div>
 <div id="wrap">   <div id="content">
     <div id="main">
-	<div class="class"><i class="fa fa-folder-open"></i><span style="padding-left: 10px;">信息科技</span><span style="padding-left: 10px;">共 109 篇</span></div>	    	 
+	<div class="class"><i class="fa fa-folder-open"></i><span style="padding-left: 10px;">信息科技</span><span style="padding-left: 10px;">共 110 篇</span></div>	    	 
+      <div id="log-693" class="post_list">
+	  <a href="/b7/693.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">Excel 使用技巧及相关软件</h2></a>      <div class="excerpt">
+	  	  <div class="textPost" data-url="/b7/693.html"><strong>1、如何在excel中批量插入水平分页符？</strong><br>
+
+工具》宏》Visual Basic编辑器，添加以下代码：（在WPS里，开发工具——切换到VB环境）<br>
+
+<pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="objectivec hljs" codemark="1">Sub Page_Break()
+Dim Rng As Range
+For Each Rng In Range(<span class="hljs-string">"A1:A5835"</span>)
+       If Rng<span class="hljs-variable">.Value</span> = <span class="hljs-string">"以此处为分页"</span> Then
+                ActiveSheet<span class="hljs-variable">.HPageBreaks</span><span class="hljs-variable">.Add</span> Rng
+        End If
+Next
+End Sub</code></pre>
+
+注意，A1:A5835，是指定要插入水平分页符的范围，其中单元格A1的值为“标记名称”，就是按指定的标记名称插入分布符，保存后，执行该宏即可。</div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2021-07-19 通过网页 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(10505) <a href="/b7/693.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
       <div id="log-686" class="post_list">
 	  <a href="/b7/686.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">如何给 Win11 开启传统右键菜单?（附注册表导入）</h2></a>      <div class="excerpt">
 	  	  <div class="textPost" data-url="/b7/686.html">Windows 11新的右键菜单虽然简单，但是感觉没有传统的右键菜单流畅，学习和适应可能需要时间。不需要在Win11上点击“show more options”直接调出传统的右键菜单。<br>
@@ -375,7 +399,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2021-07-06 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4993) <a href="/b7/686.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5000) <a href="/b7/686.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -400,7 +424,7 @@ Betanews网站上给出了这样的一套方法，其实国内之前也有人用
 	  <div class="meta">
 	  <p class="time">2021-07-06 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4831) <a href="/b7/685.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4839) <a href="/b7/685.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -421,7 +445,7 @@ HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Explorer\Advanced\T
 	  <div class="meta">
 	  <p class="time">2021-07-04 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5842) <a href="/b7/679.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5851) <a href="/b7/679.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -434,7 +458,7 @@ HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Explorer\Advanced\T
 	  <div class="meta">
 	  <p class="time">2021-06-29 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4575) <a href="/b7/674.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4587) <a href="/b7/674.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -450,7 +474,7 @@ CSV 输入的第 1 行字段数有错。<br>
 	  <div class="meta">
 	  <p class="time">2021-06-29 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(10861) <a href="/b7/672.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(10873) <a href="/b7/672.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -475,7 +499,7 @@ exit<br><br>
 	  <div class="meta">
 	  <p class="time">2021-06-20 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4836) <a href="/b7/667.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4851) <a href="/b7/667.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -497,7 +521,7 @@ exit<br><br>
 	  <div class="meta">
 	  <p class="time">2021-04-04 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4257) <a href="/b7/645.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4266) <a href="/b7/645.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -527,7 +551,7 @@ pause&gt;nul</code></pre></div>
 	  <div class="meta">
 	  <p class="time">2021-01-24 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5042) <a href="/b7/638.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5048) <a href="/b7/638.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -540,30 +564,11 @@ pause&gt;nul</code></pre></div>
 	  <div class="meta">
 	  <p class="time">2021-01-18 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4938) <a href="/b7/637.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-629" class="post_list">
-	  <a href="/b7/629.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">让php强制使用https协议（http自动跳转到https）</h2></a>      <div class="excerpt">
-	  	  <div class="textPost" data-url="/b7/629.html">其实很简单，在你的程序引用的全局脚本加上
-<br>
-<pre style="max-width:100%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="php hljs" codemark="1"><span class="hljs-keyword">if</span>(<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">"SERVER_PORT"</span>] !== <span class="hljs-string">'443'</span>) {
-  header(<span class="hljs-string">'location:https://'</span>.<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">'SERVER_NAME'</span>].<span class="hljs-variable">$_SERVER</span>[<span class="hljs-string">'REQUEST_URI'</span>]);
-  <span class="hljs-keyword">exit</span>;
-}</code></pre>
-应该是通用的<br>
-如果你没有引用的全局脚本，建议你写一个（更方便你的开发），本人建议有能力的用上框架，是不错的<br>
-有的人会问我怎么不使用$_SERVER["HTTPS"]变量，因为这个是局限性的，fastcgi等是无用的（例如nginx），而$_SERVER["SERVER_PORT"]是一定存在的，无论是apache还是nginx等等都可以使用</p></div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2020-12-22 通过网页 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4937) <a href="/b7/629.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4946) <a href="/b7/637.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	<div class="pagination">
-		<span class="info"> 共计：109 条记录 每页:10条</span><a href='list-7-1.html'>首页</a><a href='list-7-4.html'>&lt;</a><a href='list-7-3.html'>3</a><a href='list-7-4.html'>4</a><span class="current">5</span><a href='list-7-6.html'>6</a><a href='list-7-7.html'>7</a><a href='list-7-6.html'>&gt;</a><a href='list-7-11.html'>尾页</a>	</div>
+		<span class="info"> 共计：110 条记录 每页:10条</span><a href='list-7-1.html'>首页</a><a href='list-7-4.html'>&lt;</a><a href='list-7-3.html'>3</a><a href='list-7-4.html'>4</a><span class="current">5</span><a href='list-7-6.html'>6</a><a href='list-7-7.html'>7</a><a href='list-7-6.html'>&gt;</a><a href='list-7-11.html'>尾页</a>	</div>
     </div> 
 	<div id="sidebar"> 
      <div class="sidebar">

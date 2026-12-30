@@ -358,7 +358,26 @@ document.body.addEventListener('input', POWERMODE);
 </div>
 <div id="wrap">   <div id="content">
     <div id="main">
-	<div class="class"><i class="fa fa-folder-open"></i><span style="padding-left: 10px;">信息科技</span><span style="padding-left: 10px;">共 109 篇</span></div>	    	 
+	<div class="class"><i class="fa fa-folder-open"></i><span style="padding-left: 10px;">信息科技</span><span style="padding-left: 10px;">共 110 篇</span></div>	    	 
+      <div id="log-285" class="post_list">
+	  <a href="/b7/285.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">php把时间计算成几分钟前，几小时前，几天前的函数</h2></a>      <div class="excerpt">
+	  	  <div class="textPost" data-url="/b7/285.html"><pre style="max-width:98%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="php hljs" codemark="1"><span class="hljs-preprocessor">&lt;?php</span>
+<span class="hljs-comment">//计算时间，规则如下，如果一小时内，显示分钟，如果大于1小时小于1天显示小时，如果大于天且小于3天，显示天数，否则显示日期时间</span>
+<span class="hljs-function"><span class="hljs-keyword">function</span> <span class="hljs-title">time_aaa</span><span class="hljs-params">(<span class="hljs-variable">$s</span>)</span></span>{ 
+    <span class="hljs-variable">$m</span>=<span class="hljs-number">0</span>;<span class="hljs-variable">$hr</span>=<span class="hljs-number">0</span>;<span class="hljs-variable">$d</span>=<span class="hljs-number">0</span>;<span class="hljs-variable">$td</span>=<span class="hljs-string">"now"</span>; 
+    <span class="hljs-keyword">if</span>(<span class="hljs-variable">$s</span>&gt;<span class="hljs-number">59</span>) { 
+        <span class="hljs-variable">$m</span> = (int)(<span class="hljs-variable">$s</span>/<span class="hljs-number">60</span>); 
+        <span class="hljs-variable">$s</span> = <span class="hljs-variable">$s</span>-(<span class="hljs-variable">$m</span>*<span class="hljs-number">60</span>); <span class="hljs-comment">// sec left over </span>
+        <span class="hljs-variable">$td</span> = <span class="hljs-string">"$m 秒钟前"</span>; 
+    } </code></pre></div>	  
+	  </div>	
+	  <div class="meta">
+	  <p class="time">2011-11-01 通过网页 
+	  	  	  	  </p>
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5228) <a href="/b7/285.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+	 
+	</p></div></div> 
+	 
       <div id="log-268" class="post_list">
 	  <a href="/b7/268.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">网页打开错误码404等</h2></a>      <div class="excerpt">
 	  	  <div class="textPost" data-url="/b7/268.html"><p>1xx-信息提示</p><br><p>这些状态代码表示临时的响应。客户端在收到常规响应之前，应准备接收一个或多个1xx响应。</p><br><p>100-继续。</p><br><p>101-切换协议。</p><br><p>2xx-成功</p><br><p>这类状态代码表明服务器成功地接受了客户端请求。</p><br><p>200-确定。客户端请求已成功。</p></div>	  
@@ -366,7 +385,7 @@ document.body.addEventListener('input', POWERMODE);
 	  <div class="meta">
 	  <p class="time">2011-06-09 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4848) <a href="/b7/268.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4857) <a href="/b7/268.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -387,7 +406,7 @@ RewriteCond %{HTTP_HOST} moiya.tk$ [NC]
 	  <div class="meta">
 	  <p class="time">2011-05-20 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4709) <a href="/b7/255.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4717) <a href="/b7/255.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -402,7 +421,7 @@ RewriteCond %{HTTP_HOST} moiya.tk$ [NC]
 	  <div class="meta">
 	  <p class="time">2011-05-18 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4888) <a href="/b7/254.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4895) <a href="/b7/254.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -413,7 +432,7 @@ RewriteCond %{HTTP_HOST} moiya.tk$ [NC]
 	  <div class="meta">
 	  <p class="time">2011-05-17 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5261) <a href="/b7/253.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5270) <a href="/b7/253.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -427,7 +446,7 @@ hour=new Date</div>
 	  <div class="meta">
 	  <p class="time">2011-01-12 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4852) <a href="/b7/188.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(4859) <a href="/b7/188.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -438,7 +457,7 @@ hour=new Date</div>
 	  <div class="meta">
 	  <p class="time">2010-12-23 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5321) <a href="/b7/170.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5327) <a href="/b7/170.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -449,7 +468,7 @@ hour=new Date</div>
 	  <div class="meta">
 	  <p class="time">2010-12-21 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5019) <a href="/b7/169.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5026) <a href="/b7/169.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -465,7 +484,7 @@ hour=new Date</div>
 	  <div class="meta">
 	  <p class="time">2009-03-19 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5374) <a href="/b7/80.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5380) <a href="/b7/80.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	 
@@ -476,26 +495,11 @@ hour=new Date</div>
 	  <div class="meta">
 	  <p class="time">2009-01-06 通过网页 
 	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5342) <a href="/b7/71.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
-	 
-	</p></div></div> 
-	 
-      <div id="log-70" class="post_list">
-	  <a href="/b7/70.html"><h2 style="border-bottom: 1px dashed #e0e0e0;line-height: 1.5em;font-weight: bold;font-size: 20px;">让< img >和< div >在同一行上</h2></a>      <div class="excerpt">
-	  	  <div class="textPost" data-url="/b7/70.html"><div><b>图像与DIV在同一行</b></div><pre style="max-width:98%;overflow-x:auto;white-space: pre-wrap;white-space: -moz-pre-wrap;white-space: -pre-wrap;white-space: -o-pre-wrap;word-wrap: break-word;line-height: 1.8em;"><code class="html hljs xml" codemark="1"><span class="hljs-tag"><<span class="hljs-title">div</span> <span class="hljs-attribute">align</span>=<span class="hljs-value">center</span>></span>
-<span class="hljs-tag"><<span class="hljs-title">a</span> <span class="hljs-attribute">href</span>=<span class="hljs-value">"attachment.php?fid=215"</span> <span class="hljs-attribute">target</span>=<span class="hljs-value">"_blank"</span>></span>
-<span class="hljs-tag"><<span class="hljs-title">img</span> <span class="hljs-attribute">src</span>=<span class="hljs-value">"attachment.php?fid=215"</span> <span class="hljs-attribute">class</span>=<span class="hljs-value">"insertimage"</span>  <span class="hljs-attribute">border</span>=<span class="hljs-value">"0"</span>   /></span><span class="hljs-tag"></<span class="hljs-title">a</span>></span>
-<span class="hljs-tag"><<span class="hljs-title">divid="ZX"style="clear:left;display:inline;"ondblclick="createSubTree(id);"</span>></span>中心<span class="hljs-tag"></<span class="hljs-title">div</span>></span>
-<span class="hljs-tag"></<span class="hljs-title">div</span>></span></code></pre></div>	  
-	  </div>	
-	  <div class="meta">
-	  <p class="time">2009-01-06 通过网页 
-	  	  	  	  </p>
-      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(6396) <a href="/b7/70.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
+      <p class="navPost"><i class="iconfont icon-view"></i> 浏览(5349) <a href="/b7/71.html#comments"><i class="iconfont icon-com"></i> 评论(0)</a> 
 	 
 	</p></div></div> 
 	<div class="pagination">
-		<span class="info"> 共计：109 条记录 每页:10条</span><a href='list-7-1.html'>首页</a><a href='list-7-8.html'>&lt;</a><a href='list-7-6.html'>6</a><a href='list-7-7.html'>7</a><a href='list-7-8.html'>8</a><span class="current">9</span><a href='list-7-10.html'>10</a><a href='list-7-11.html'>11</a><a href='list-7-10.html'>&gt;</a><a href='list-7-11.html'>尾页</a>	</div>
+		<span class="info"> 共计：110 条记录 每页:10条</span><a href='list-7-1.html'>首页</a><a href='list-7-8.html'>&lt;</a><a href='list-7-6.html'>6</a><a href='list-7-7.html'>7</a><a href='list-7-8.html'>8</a><span class="current">9</span><a href='list-7-10.html'>10</a><a href='list-7-11.html'>11</a><a href='list-7-10.html'>&gt;</a><a href='list-7-11.html'>尾页</a>	</div>
     </div> 
 	<div id="sidebar"> 
      <div class="sidebar">
